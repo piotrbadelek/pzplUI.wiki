@@ -19,8 +19,9 @@ Here's the explaination:
 - Segoe UI Symbol (Symbols)
 - Noto Color Emoji (Symbols)
 
-<br>
+
 ## Font Sizes<br>
+
 ![Font Sizes](https://raw.githubusercontent.com/ProgramistaZpolski/pzplUI/master/wikiimg/Screenshot_2020-11-27%20pzplUI(12).png)
 
 - h1 - 2.5rem
