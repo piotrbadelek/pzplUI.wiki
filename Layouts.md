@@ -41,8 +41,8 @@ The multiline class automatically puts your colums into several rows.<br>
 ![allinone](https://raw.githubusercontent.com/ProgramistaZpolski/pzplUI/master/wikiimg/Screenshot_2020-11-28%20pzplUI(1).png)<br>
 All the items in this picture are in one div, with the class of multiline:
 ```html
-<div class="flexbox 
-	<div class="column flex-
+<div class="flexbox multiline"> 
+	<div class="column flex-45">
 		<p class="showcasegrid bg-success">First column</p>
 	</div>
 	<div class="column">
