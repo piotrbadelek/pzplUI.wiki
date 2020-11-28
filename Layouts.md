@@ -59,3 +59,5 @@ All the items in this picture are in one div, with the class of multiline:
 	</div>
     </div>
 ```
+### Example
+[Try it out on jsfiddle](https://jsfiddle.net/ProgramistaZpolski/hb80dwot/12/)
